@@ -22,6 +22,7 @@ connectDB();
 app.use('/api/users', userRoutes);
 
 // test route
+// testing the routes
 app.get('/', (req, res) => {
   res.send('API is running...');
 });
